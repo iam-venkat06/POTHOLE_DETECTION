@@ -1,0 +1,25 @@
+<annotation>
+	<folder>my-project-name</folder>
+	<filename>573.jpg</filename>
+	<path>/my-project-name/573.jpg</path>
+	<source>
+		<database>Unspecified</database>
+	</source>
+	<size>
+		<width>768</width>
+		<height>513</height>
+		<depth>3</depth>
+	</size>
+	<object>
+		<name>crack</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>140</xmin>
+			<ymin>67</ymin>
+			<xmax>493</xmax>
+			<ymax>290</ymax>
+		</bndbox>
+	</object>
+</annotation>

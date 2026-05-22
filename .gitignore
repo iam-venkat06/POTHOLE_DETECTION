@@ -1,0 +1,6 @@
+*.zip
+output_crack/
+__pycache__/
+*.pt
+*.pth
+*.csv

@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 1
+names: ['manhole']
+
+roboflow:
+  workspace: new-7gymk
+  project: manhole-det
+  version: 7
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/new-7gymk/manhole-det/dataset/7

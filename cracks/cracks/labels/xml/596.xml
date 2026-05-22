@@ -1,0 +1,25 @@
+<annotation>
+	<folder>my-project-name</folder>
+	<filename>596.jpg</filename>
+	<path>/my-project-name/596.jpg</path>
+	<source>
+		<database>Unspecified</database>
+	</source>
+	<size>
+		<width>541</width>
+		<height>360</height>
+		<depth>3</depth>
+	</size>
+	<object>
+		<name>pothole</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>116</xmin>
+			<ymin>46</ymin>
+			<xmax>480</xmax>
+			<ymax>267</ymax>
+		</bndbox>
+	</object>
+</annotation>
